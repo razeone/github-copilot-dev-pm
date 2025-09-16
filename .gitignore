@@ -1,0 +1,574 @@
+# E-Commerce System .gitignore
+# Generated for InventoryManager-based e-commerce project
+
+# ==============================================
+# Python
+# ==============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ==============================================
+# Node.js / Frontend
+# ==============================================
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+.env.production
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# ==============================================
+# Database Files
+# ==============================================
+# SQLite databases
+*.sqlite
+*.sqlite3
+*.db
+
+# PostgreSQL dumps
+*.sql
+*.dump
+
+# MySQL dumps
+*.mysql
+
+# Database backups
+backup/
+*.bak
+
+# ==============================================
+# IDE and Editors
+# ==============================================
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ==============================================
+# Operating Systems
+# ==============================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================
+# Cloud and Deployment
+# ==============================================
+# Docker
+.dockerignore
+Dockerfile.*
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+
+# AWS
+.aws/
+*.pem
+
+# Azure
+.azure/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraformrc
+terraform.rc
+
+# Ansible
+*.retry
+
+# ==============================================
+# E-Commerce Specific
+# ==============================================
+# Configuration files with sensitive data
+config/local.py
+config/production.py
+settings/local.py
+settings/production.py
+
+# API keys and secrets
+.secrets
+secrets.json
+api_keys.json
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Payment processing files
+payment_logs/
+transaction_logs/
+*.receipt
+
+# Inventory data files
+inventory_backups/
+stock_data/
+*.csv
+*.xlsx
+*.xls
+!sample_data.csv
+
+# User uploaded files
+uploads/
+media/
+static/uploads/
+user_files/
+
+# Email templates (compiled)
+email_templates/compiled/
+
+# Reports and analytics
+reports/
+analytics/
+*.report
+
+# Cache files
+cache/
+.cache/
+redis_cache/
+
+# Session files
+sessions/
+*.session
+
+# ==============================================
+# Development and Testing
+# ==============================================
+# Testing
+test_results/
+.coverage
+htmlcov/
+.pytest_cache/
+.test_output/
+
+# Benchmarking
+benchmark_results/
+performance_logs/
+
+# Local development
+local/
+dev/
+development/
+
+# Migrations (keep structure, ignore data)
+**/migrations/*_data.json
+**/fixtures/test_data.json
+
+# Load testing
+load_test_results/
+*.jmx.log
+
+# Security scanning
+security_scan_results/
+*.sarif
+
+# ==============================================
+# Documentation
+# ==============================================
+# Compiled documentation
+docs/build/
+docs/_build/
+site/
+
+# Auto-generated API docs
+api_docs/generated/
+
+# ==============================================
+# Logs and Monitoring
+# ==============================================
+# Application logs
+logs/
+*.log
+*.log.*
+log_*
+
+# Error logs
+error.log
+access.log
+debug.log
+
+# Monitoring data
+monitoring/
+metrics/
+
+# ==============================================
+# Dependencies and Package Management
+# ==============================================
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# Conda
+.conda/
+
+# ==============================================
+# Custom Project Files
+# ==============================================
+# Local configuration
+local_config.py
+local_settings.json
+
+# Development database
+dev.db
+development.sqlite3
+
+# Test files (temporary)
+test_*.py.tmp
+*_test_temp.py
+
+# Backup files
+*.backup
+*.bak
+*~
+
+# Local notes
+NOTES.md
+TODO_LOCAL.md
+SCRATCH.md
+
+# IDE generated files
+.vscode/launch.json.backup
+.idea/workspace.xml.backup
+
+# ==============================================
+# Third-party Integrations
+# ==============================================
+# Stripe
+stripe_events/
+stripe_webhooks.log
+
+# PayPal
+paypal_logs/
+paypal_sandbox/
+
+# Shipping providers
+shipping_labels/
+tracking_data/
+
+# Email service logs
+email_logs/
+mailgun_logs/
+sendgrid_logs/
+
+# Analytics
+google_analytics/
+*.ga
+
+# Social media integration
+facebook_app_data/
+twitter_oauth/
+
+# ==============================================
+# Performance and Optimization
+# ==============================================
+# Profiling results
+*.prof
+*.profile
+
+# Memory dumps
+*.hprof
+*.dump
+
+# Performance logs
+perf.data
+perf.data.old
+
+# ==============================================
+# Security
+# ==============================================
+# SSL certificates
+*.crt
+*.key
+*.p12
+*.pfx
+ssl/
+
+# OAuth tokens
+oauth_tokens/
+*.token
+
+# Session keys
+session_keys/
+
+# Encryption keys
+encryption_keys/
+*.gpg
